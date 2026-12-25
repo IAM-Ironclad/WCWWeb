@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>World Clock Wall — Analog World Clocks for Tablet &amp; TV</title>
+  <meta name="description" content="Turn your tablet or TV into a wall of analog clocks for the cities you work with. No ads, clocks and daylight calculations work offline, one-time unlock across phone, tablet, and TV." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>World Clock Wall</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Android Phones · Tablets · Foldables · Android TV / Google TV</div>
+      <h1>Turn your tablet or TV into a wall of analog clocks for the cities you work with.</h1>
+      <p class="lead">
+        A quiet, legible analog clock wall built for distributed teams and desks. No ads, no tracking,
+        and clocks and daylight calculations work offline.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#pricing">See Pricing ($4.99 once)</a>
+        <a class="btn btn-secondary" href="privacy.html">Privacy Policy</a>
+      </div>
+
+      <div class="wall-frame" aria-label="Interactive world clock wall preview">
+        <div class="wall-grid" id="clockWall"></div>
+        <div class="scrubber-bar" id="scrubberBar">
+          <div class="scrubber-top">
+            <span class="scrubber-label" id="scrubberLabel">Meeting time preview: Live</span>
+            <div class="scrubber-controls">
+              <button class="scrubber-btn" type="button" id="stepBackBtn">−1h</button>
+              <button class="scrubber-btn" type="button" id="stepFwdBtn">+1h</button>
+              <button class="scrubber-btn live-reset" type="button" id="backLiveBtn" hidden>Back to live</button>
+            </div>
+          </div>
+          <input class="scrubber-slider" type="range" id="scrubberSlider" min="-720" max="720" step="15" value="0" aria-label="Preview meeting time offset in minutes" />
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Built for desks, walls, and remote teams</h2>
+      <p class="section-sub">
+        Readable across the room, responsive on phones, and navigable with a standard TV remote.
+      </p>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Adaptive Wall Layouts</h3>
+          <p>
+            Automatically sizes dials to fill phones, tablets, foldables, and widescreen TVs—with clean
+            D-pad focus states and remote controls on Android TV and Google TV.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Synchronized Meeting Preview</h3>
+          <p>
+            Scrub −12h to +12h in 15-minute steps to see every city's hands, daylight face, and
+            Yesterday/Tomorrow date shift together—with a clear preview banner and Back to live button.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Offline Clocks &amp; Daylight</h3>
+          <p>
+            Clocks and daylight calculations work offline. Day/night dials use sunrise and sunset
+            coordinates for major cities (and clearly note standard 6 AM–6 PM daylight for unmapped zones).
+          </p>
+        </article>
+        <article class="card">
+          <h3>OLED Desk Mode</h3>
+          <p>
+            Optional desk mode dims dials and gently shifts position every 45 seconds when used on
+            always-on OLED or AMOLED displays.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Watch-Style Date Windows</h3>
+          <p>
+            Show Day, Date, and Month apertures on 12, 3, 6, or 9 o'clock positions—plus custom clock
+            names like <em>Tokyo HQ</em> or <em>Client NYC</em> synced to home-screen widgets.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Zero Ads · Zero Tracking</h3>
+          <p>
+            No ad SDKs, no analytics, no account required. Clock settings stay on your device; Google
+            Play is contacted only for optional Pro purchase and restoration.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Simple, one-time pricing</h2>
+      <p class="section-sub">
+        No monthly subscription for consumers. Try everything free for 7 days, then keep the essentials
+        or unlock Pro once across your Google account.
+      </p>
+      <div class="grid-2">
+        <article class="card price-card">
+          <h3>Free Forever (Mobile &amp; Tablet)</h3>
+          <div class="price-tag">$0</div>
+          <div class="price-note">After the 7-day full Pro trial · Zero ads</div>
+          <ul class="checklist">
+            <li>2 live clocks with <strong>2-clock Full-Screen Wall Mode</strong></li>
+            <li>1 matching home-screen widget</li>
+            <li>Day/Night analog dials with Date window at 3 o'clock</li>
+            <li>Your choice of <strong>12-hour or 24-hour</strong> digital time &amp; Keep Screen On</li>
+            <li>Saved clocks #3+ and custom settings are preserved, never deleted</li>
+          </ul>
+        </article>
+
+        <article class="card price-card featured">
+          <h3>World Clock Wall Pro (Phone, Tablet &amp; TV)</h3>
+          <div class="price-tag">$4.99 <span style="font-size:1rem;font-weight:600;color:#475569;">once</span></div>
+          <div class="price-note">One Google Play purchase unlocks phones, tablets &amp; Android TV / Google TV</div>
+          <ul class="checklist">
+            <li>Unlimited live clocks &amp; home-screen widgets</li>
+            <li>Android TV / Google TV wall display access (after 7-day TV preview)</li>
+            <li>Synchronized Meeting Time Preview &amp; D-pad remote scrubbing</li>
+            <li>Full Day/Date/Month dial customization (12 / 3 / 6 / 9 positions)</li>
+            <li>OLED desk mode (dim &amp; 45s shift), custom clock names &amp; grid controls</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="roadmap">
+      <h2>Roadmap</h2>
+      <p class="section-sub">Focused releases built step by step from real remote-work needs.</p>
+      <div class="card">
+        <div class="roadmap-item">
+          <span class="badge live">V1 · Current</span>
+          <div>
+            <strong>Phone, Tablet &amp; Android TV Wall</strong><br />
+            <span style="color:#475569;font-size:0.93rem;">Offline analog Day/Night clocks, 2-clock free Wall Mode, unified $4.99 cross-device unlock, clear Preview banner with Back to live, widgets, and OLED desk mode.</span>
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <span class="badge next">V1.1 · Next</span>
+          <div>
+            <strong>Future Date Picker, Working-Hours Overlap &amp; Copy Summary</strong><br />
+            <span style="color:#475569;font-size:0.93rem;">Check calls next Tuesday across differing daylight-saving dates, highlight team overlap windows, and copy plain-text meeting summaries to WhatsApp, Teams, or email.</span>
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <span class="badge">V2 · Planned</span>
+          <div>
+            <strong>Calendar Rim Marks &amp; Pro+ / Commercial Wall Displays</strong><br />
+            <span style="color:#475569;font-size:0.93rem;">Outer-bezel event arcs with Sun/Moon badges (Android calendars &amp; read-only .ics feeds for TV) and annual per-screen licensing for offices and lobbies.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 World Clock Wall · Built by Farhan (<code>com.nodebrace.wcw</code>)</span>
+      <span>
+        <a href="privacy.html">Privacy Policy</a> ·
+        <a href="mailto:farhan0795@gmail.com">farhan0795@gmail.com</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const CITIES = [
+        { name: "Lahore", zone: "Asia/Karachi", label: "PKT" },
+        { name: "London", zone: "Europe/London", label: "UK" },
+        { name: "New York", zone: "America/New_York", label: "ET" },
+      ];
+
+      const wallEl = document.getElementById("clockWall");
+      const sliderEl = document.getElementById("scrubberSlider");
+      const barEl = document.getElementById("scrubberBar");
+      const labelEl = document.getElementById("scrubberLabel");
+      const backLiveBtn = document.getElementById("backLiveBtn");
+      const stepBackBtn = document.getElementById("stepBackBtn");
+      const stepFwdBtn = document.getElementById("stepFwdBtn");
+
+      let offsetMinutes = 0;
+
+      function getZonedParts(date, timeZone) {
+        const fmt = new Intl.DateTimeFormat("en-US", {
+          timeZone,
+          hour12: false,
+          year: "numeric",
+          month: "short",
+          day: "2-digit",
+          weekday: "short",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+        });
+        const map = {};
+        for (const p of fmt.formatToParts(date)) map[p.type] = p.value;
+        const hour24 = Number(map.hour) % 24;
+        const minute = Number(map.minute);
+        const second = Number(map.second);
+        const key = `${map.year}-${map.month}-${map.day}`;
+        return {
+          hour24,
+          minute,
+          second,
+          day: map.day,
+          month: map.month.toUpperCase(),
+          weekday: map.weekday.toUpperCase(),
+          key,
+        };
+      }
+
+      function buildTicks(isDay) {
+        const tickColor = isDay ? "#334155" : "#cbd5e1";
+        let out = "";
+        for (let i = 0; i < 60; i++) {
+          const angle = i * 6;
+          const isHour = i % 5 === 0;
+          const y1 = isHour ? 11 : 12;
+          const y2 = isHour ? 22 : 17;
+          const w = isHour ? 2.6 : 1.1;
+          out += `<line x1="100" y1="${y1}" x2="100" y2="${y2}" stroke="${tickColor}" stroke-width="${w}" stroke-linecap="round" transform="rotate(${angle} 100 100)" />`;
+        }
+        return out;
+      }
+
+      function renderClockCard(city, date, localKey) {
+        const p = getZonedParts(date, city.zone);
+        const isDay = p.hour24 >= 6 && p.hour24 < 18;
+        const face = isDay ? "#fdfdfc" : "#0b1426";
+        const rim = isDay ? "#d8dee9" : "#26385d";
+        const handMain = isDay ? "#0f172a" : "#f8fafc";
+        const handSec = isDay ? "#dc2626" : "#60a5fa";
+        const numColor = isDay ? "#1e293b" : "#e2e8f0";
+        const winBg = isDay ? "#f1f5f9" : "#1a2947";
+        const winText = isDay ? "#0f172a" : "#f8fafc";
+
+        const hourAngle = ((p.hour24 % 12) + p.minute / 60) * 30;
+        const minAngle = (p.minute + p.second / 60) * 6;
+        const secAngle = p.second * 6;
+
+        const hr12 = p.hour24 % 12 || 12;
+        const ampm = p.hour24 >= 12 ? "PM" : "AM";
+        const digital = `${String(hr12).padStart(2, "0")}:${String(p.minute).padStart(2, "0")} ${ampm}`;
+
+        const dayDiffNote = p.key !== localKey ? (p.key > localKey ? " · Tomorrow" : " · Yesterday") : "";
+
+        return `
+          <div class="clock-card ${isDay ? "day" : "night"}">
+            <span class="phase-pill">${isDay ? "Day" : "Night"} · ${city.label}</span>
+            <svg class="clock-svg" viewBox="0 0 200 200" role="img" aria-label="${city.name} analog clock showing ${digital}">
+              <circle cx="100" cy="100" r="94" fill="${face}" stroke="${rim}" stroke-width="5" />
+              ${buildTicks(isDay)}
+              <text x="100" y="42" text-anchor="middle" font-size="14" font-weight="700" fill="${numColor}">12</text>
+              <text x="100" y="168" text-anchor="middle" font-size="14" font-weight="700" fill="${numColor}">6</text>
+              <text x="36" y="105" text-anchor="middle" font-size="14" font-weight="700" fill="${numColor}">9</text>
+              <rect x="134" y="88" width="28" height="24" rx="4" fill="${winBg}" stroke="${rim}" stroke-width="1.2" />
+              <text x="148" y="104" text-anchor="middle" font-size="11.5" font-weight="700" fill="${winText}">${p.day}</text>
+              <line x1="100" y1="100" x2="100" y2="56" stroke="${handMain}" stroke-width="5" stroke-linecap="round" transform="rotate(${hourAngle} 100 100)" />
+              <line x1="100" y1="100" x2="100" y2="34" stroke="${handMain}" stroke-width="3.2" stroke-linecap="round" transform="rotate(${minAngle} 100 100)" />
+              <line x1="100" y1="114" x2="100" y2="26" stroke="${handSec}" stroke-width="1.6" stroke-linecap="round" transform="rotate(${secAngle} 100 100)" />
+              <circle cx="100" cy="100" r="5" fill="${handMain}" />
+              <circle cx="100" cy="100" r="2.2" fill="${handSec}" />
+            </svg>
+            <div class="city-name">${city.name}</div>
+            <div class="digital-time">${digital}</div>
+            <div class="date-meta">${p.weekday}, ${p.month} ${p.day}${dayDiffNote}</div>
+          </div>
+        `;
+      }
+
+      function formatOffset(min) {
+        const sign = min > 0 ? "+" : "−";
+        const abs = Math.abs(min);
+        const h = Math.floor(abs / 60);
+        const m = abs % 60;
+        return `${sign}${h}h ${String(m).padStart(2, "0")}m`;
+      }
+
+      function render() {
+        const target = new Date(Date.now() + offsetMinutes * 60000);
+        const localZone = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+        const localKey = getZonedParts(target, localZone).key;
+        wallEl.innerHTML = CITIES.map((c) => renderClockCard(c, target, localKey)).join("");
+
+        const isPreview = offsetMinutes !== 0;
+        barEl.classList.toggle("preview", isPreview);
+        backLiveBtn.hidden = !isPreview;
+        if (isPreview) {
+          const previewDate = new Intl.DateTimeFormat("en-US", {
+            weekday: "short",
+            month: "short",
+            day: "numeric",
+          }).format(target);
+          labelEl.textContent = `Preview · ${previewDate} · ${formatOffset(offsetMinutes)}`;
+        } else {
+          labelEl.textContent = "Meeting time preview: Live";
+        }
+      }
+
+      function setOffset(next) {
+        offsetMinutes = Math.max(-720, Math.min(720, next));
+        sliderEl.value = String(offsetMinutes);
+        render();
+      }
+
+      sliderEl.addEventListener("input", (e) => setOffset(Number(e.target.value)));
+      stepBackBtn.addEventListener("click", () => setOffset(offsetMinutes - 60));
+      stepFwdBtn.addEventListener("click", () => setOffset(offsetMinutes + 60));
+      backLiveBtn.addEventListener("click", () => setOffset(0));
+
+      render();
+      setInterval(render, 1000);
+    })();
+  </script>
+</body>
+</html>
